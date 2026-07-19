@@ -25,8 +25,8 @@ That's it. You now have an AI assistant that can read this whole folder.
 ## Step 1 - Download this kit
 
 ```
-git clone https://github.com/hsaraogi7/bm-email-marketing-os.git
-cd bm-email-marketing-os
+git clone https://github.com/hsaraogi7/emailmarketingos.git
+cd emailmarketingos
 claude
 ```
 
